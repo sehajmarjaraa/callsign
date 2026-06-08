@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "sector": "Streaming & Media",
+    "quarter": "Q1 2026",
+    "archetype": "Constructive",
+    "one_liner": "Revenue +16% and margin expanding, ads scaling to ~$3B — but guidance reaffirmed, not raised.",
+    "generated_by": "callsignal v0.3 · public transcript (Apr 16, 2026) · rubric @ temp 0"
+  },
+  "signal": {
+    "label": "constructive",
+    "composite_score": 72,
+    "confidence": 0.83,
+    "drivers": [
+      {
+        "title": "Revenue +16% with margin expansion",
+        "detail": "Q1 revenue of $12.25B grew 16% year over year and operating margin rose to 32.3% from 31.7%, with operating income of $4.0B up 18%.",
+        "contribution": 11
+      },
+      {
+        "title": "Advertising scaling toward ~$3B",
+        "detail": "The advertiser base grew over 70% in 2025 to 4,000+, programmatic is heading past 50% of non-live ad sales, and the ~$3B 2026 ad target was reaffirmed.",
+        "contribution": 8
+      },
+      {
+        "title": "Guidance reaffirmed, not raised; EPS flattered",
+        "detail": "Full-year guidance (12–14% revenue growth, 31.5% margin) was only maintained, and reported EPS was inflated by a one-time $2.8B Warner Bros. Discovery termination fee.",
+        "contribution": -4
+      }
+    ]
+  },
+  "sentiment": {
+    "score": 0.55,
+    "label": "Positive",
+    "summary": "Constructive but measured. Management leans on realized momentum and a multi-engine model (members, pricing, ads) rather than a single headline, and is candid that it is early in the year.",
+    "evidence": [
+      {
+        "quote": "We have seen really good progress so far in this first quarter that builds on the solid momentum and results from 2025.",
+        "speaker": "Gregory Peters, Co-CEO",
+        "section": "prepared",
+        "context": "Frames the quarter as continuation of a trend rather than a one-off beat."
+      },
+      {
+        "quote": "We feel great about the business and the organic growth opportunity ahead. We are as energized as ever to achieve our mission to entertain the world.",
+        "speaker": "Theodore Sarandos, Co-CEO",
+        "section": "prepared",
+        "context": "Confident closing tone, anchored on 'organic' growth — a deliberate contrast to acquisition-led narratives."
+      },
+      {
+        "quote": "Of course, it is early in the year. There is still plenty of time to go and plenty of work left to do.",
+        "speaker": "Gregory Peters, Co-CEO",
+        "section": "prepared",
+        "context": "Self-imposed caution that keeps the tone credible rather than euphoric."
+      }
+    ]
+  },
+  "tone": {
+    "constructive": 0.6,
+    "neutral": 0.3,
+    "cautious": 0.1,
+    "note": "Cautious share is mostly the 'early in the year' framing and the measured gaming commentary; the core results carry a constructive tone."
+  },
+  "hedging": {
+    "prepared_density": 12.7,
+    "qa_density": 5.0,
+    "prepared_count": 2,
+    "qa_count": 1,
+    "prepared_words": 158,
+    "qa_words": 202,
+    "top_terms": [
+      { "term": "about", "count": 2 },
+      { "term": "we feel", "count": 1 }
+    ],
+    "note": "Computed in-browser by the deterministic counter over the committed transcript excerpt (public/samples/transcripts/nflx.txt). The lowest Q&A hedge density in the set — management answered the ad and Nielsen questions directly."
+  },
+  "guidance": {
+    "direction": "reaffirmed",
+    "metric": "FY2026 revenue growth & operating margin",
+    "prior": "Revenue +12% to +14%; operating margin 31.5%",
+    "updated": "Revenue +12% to +14%; operating margin 31.5%",
+    "magnitude": "Unchanged; Q1 came in slightly ahead of plan on subscription revenue",
+    "evidence": [
+      {
+        "quote": "We are maintaining our guidance and strong outlook for organic growth that we established for 2026: revenue growth of 12% to 14% and operating margin at 31.5%.",
+        "speaker": "Gregory Peters, Co-CEO",
+        "section": "prepared",
+        "context": "Explicitly maintains rather than raises — a strong quarter held against a full-year frame, not extrapolated."
+      }
+    ]
+  },
+  "capex": {
+    "tone": "disciplined",
+    "summary": "Investment is performance-gated. New bets like gaming are explicitly kept small relative to content spend and scaled only on demonstrated engagement and retention.",
+    "evidence": [
+      {
+        "quote": "We will continue to ramp our investment — still small relative to overall content spend — based on demonstrated performance.",
+        "speaker": "Gregory Peters, Co-CEO",
+        "section": "qa",
+        "context": "Spending tied to proof points rather than ambition — a disciplined posture versus the others in the set."
+      }
+    ]
+  },
+  "qa_defensiveness": {
+    "score": 0.18,
+    "non_answer_ratio": 0.1,
+    "analyst_questions": 10,
+    "non_answers": 1,
+    "deflections": [
+      {
+        "question": "How is the total advertiser base growing, and how much is direct vs third-party DSP? (Dan Salmon, New Street)",
+        "answer": "Our advertiser base grew over 70% year over year in 2025 to more than 4 thousand advertisers. Programmatic is on its way to becoming more than 50% of our non-live ads business.",
+        "assessment": "Quantified and specific on both growth and channel mix — a direct answer.",
+        "is_non_answer": false
+      },
+      {
+        "question": "With Nielsen's methodology change lowering streaming viewership, what is the impact on ad revenue? (Rich Greenfield, LightShed)",
+        "answer": "Nielsen Gauge is not the currency for the video marketplace. Given that there is no change in consumer behavior, we continue to expect to deliver $3 billion in advertising revenue this year.",
+        "assessment": "Reframes rather than fully engages the methodology concern, but reaffirms the concrete $3B target — lightly defensive.",
+        "is_non_answer": false
+      }
+    ]
+  },
+  "cautious_phrases": [
+    {
+      "phrase": "it is early in the year. There is still plenty of time to go and plenty of work left to do",
+      "speaker": "Gregory Peters, Co-CEO",
+      "section": "prepared",
+      "context": "Deliberate restraint against a strong start — keeps the full-year guide intact rather than chasing it."
+    },
+    {
+      "phrase": "we are still scratching the surface of what we can ultimately do",
+      "speaker": "Gregory Peters, Co-CEO",
+      "section": "qa",
+      "context": "On gaming — signals an early-stage, unproven initiative rather than a committed growth driver."
+    },
+    {
+      "phrase": "still small relative to overall content spend",
+      "speaker": "Gregory Peters, Co-CEO",
+      "section": "qa",
+      "context": "Caps expectations on new investment areas and underscores spending discipline."
+    }
+  ],
+  "qoq_deltas": [
+    { "metric": "Revenue ($B, YoY)", "prior": 10.6, "current": 12.25, "delta": 1.65, "direction": "up", "higher_is_better": true },
+    { "metric": "Operating income ($B, YoY)", "prior": 3.4, "current": 4.0, "delta": 0.6, "direction": "up", "higher_is_better": true },
+    { "metric": "Operating margin (%)", "prior": 31.7, "current": 32.3, "delta": 0.6, "direction": "up", "higher_is_better": true },
+    { "metric": "Ad advertisers (YoY %)", "prior": "—", "current": "+70%", "delta": 0, "direction": "up", "higher_is_better": true }
+  ],
+  "narrative_shift": "The story continued its move away from quarterly subscriber counts toward a multi-engine model — revenue growth, pricing, and a fast-scaling ad business — with advertising increasingly carrying the forward narrative."
+}

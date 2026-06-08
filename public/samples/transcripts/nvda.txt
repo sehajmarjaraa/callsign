@@ -1,0 +1,28 @@
+NVIDIA CORPORATION (NVDA) — Q1 FY2027 EARNINGS CALL — May 20, 2026
+Verbatim excerpt of the public earnings call, used for educational analysis. Source: The Motley Fool transcript and NVIDIA investor materials. Quotes are reproduced as spoken; this is a representative excerpt, not the full call.
+
+PREPARED REMARKS
+
+Colette Kress (EVP & CFO): Delivered an exceptional quarter. With revenue, operating income, and free cash flow exceeding our prior records. Total revenue was $82 billion, up 85% year over year and up 20% sequentially. Data Center revenue was a record, driven by the ramp of our Blackwell architecture.
+
+Colette Kress (EVP & CFO): In Q1, we increased total supply inclusive of inventory purchase commitments on prepaids to $145 billion. We are not immune to supply challenges, and we continue to work closely with our partners to expand capacity.
+
+Colette Kress (EVP & CFO): On China, the environment remains fluid. We are uncertain whether any imports will be allowed, and our outlook assumes no meaningful data center revenue from China in the quarter.
+
+Colette Kress (EVP & CFO): For the second quarter of fiscal 2027, total revenue is expected to be $91 billion, plus or minus 2%.
+
+Jensen Huang (President & CEO): Demand has gone parabolic. The reason is simple. Agentic AI has arrived. NVIDIA is the platform of this era. Of all the platforms in the world, NVIDIA Compute supports the richest diversity of demand.
+
+Operator: We will now take questions.
+
+Q&A
+
+Joseph Moore (Morgan Stanley): What drove the change in segmentation? What is the philosophy behind giving us the numbers that way? And then can you talk about any competitive differences between the two segments?
+
+Jensen Huang (President & CEO): We wanted to understand our business better. AI is very diverse. The simplest way of understanding our business. Each one of them have different stacks in a lot of ways. They have different operating systems.
+
+Vivek Arya (Bank of America Securities): Is this an incremental workload? Is this kind of cannibalizing what the GPU would have done otherwise? And then secondly, the $20 billion number, is that for standalone Vera CPUs?
+
+Jensen Huang (President & CEO): The 20 billion is for standalone CPU. The harness runs on CPU. And the tool use runs on CPUs.
+
+Colette Kress (EVP & CFO): On the ramp timing, it is hard to say at this point, what will be a faster ramp. We will know more as the quarter develops.

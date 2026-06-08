@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "ticker": "TSLA",
+    "company": "Tesla",
+    "sector": "Automotive & Energy",
+    "quarter": "Q1 2026",
+    "archetype": "Mixed",
+    "one_liner": "Margins rebounded, but deliveries missed and capex >$25B brings negative free cash flow ahead.",
+    "generated_by": "callsignal v0.3 · public transcript (Apr 22, 2026) · rubric @ temp 0"
+  },
+  "signal": {
+    "label": "neutral",
+    "composite_score": 51,
+    "confidence": 0.74,
+    "drivers": [
+      {
+        "title": "Auto gross margin rebounded",
+        "detail": "Automotive gross margin excluding credits improved to 19.2% from 17.9% sequentially, and total GAAP gross margin reached 21.1% — the quarter's clearest positive.",
+        "contribution": 6
+      },
+      {
+        "title": "Deliveries missed; energy storage fell sharply",
+        "detail": "358,023 deliveries grew just 6.3% YoY and came in below expectations, while energy storage deployments fell ~38% sequentially to 8.8 GWh.",
+        "contribution": -8
+      },
+      {
+        "title": "Capex >$25B drives negative FCF; timelines uncertain",
+        "detail": "Management more than doubled the capex plan for AI, Robotaxi and Optimus, conceded negative free cash flow for the rest of the year, and called Optimus output 'impossible to predict.'",
+        "contribution": -3
+      }
+    ]
+  },
+  "sentiment": {
+    "score": 0.06,
+    "label": "Mixed",
+    "summary": "A genuinely two-sided call. Confident, specific optimism about a future built on AI, Robotaxi and Optimus sits directly alongside a near-term delivery miss, a sharp energy-storage decline, and an explicit admission of cash burn ahead.",
+    "evidence": [
+      {
+        "quote": "I think we've got a very exciting year ahead of us with 2026. We're going to be substantially increasing our investments in the future so we should expect to see significant — a very significant increase in capital expenditures, but I think well justified for a substantially increased future revenue stream.",
+        "speaker": "Elon Musk, CEO",
+        "section": "prepared",
+        "context": "Frames heavy spend as an investment in future revenue — optimism contingent on execution, not realized results."
+      },
+      {
+        "quote": "While this may seem a lot and will have the impact of negative free cash flow for the rest of the year, we believe this is the right strategy.",
+        "speaker": "Vaibhav Taneja, CFO",
+        "section": "prepared",
+        "context": "Unusually candid concession of negative free cash flow — the cautious counterweight to the growth narrative."
+      },
+      {
+        "quote": "Optimus will be our biggest product — not just Tesla's biggest product ever, but probably the biggest product ever.",
+        "speaker": "Elon Musk, CEO",
+        "section": "prepared",
+        "context": "High-conviction future claim with no near-term financial anchor — characteristic of the mixed read."
+      }
+    ]
+  },
+  "tone": {
+    "constructive": 0.42,
+    "neutral": 0.32,
+    "cautious": 0.26,
+    "note": "Constructive and cautious shares are close, which is the defining feature of the call: a future-tense bull case stacked on a present-tense soft patch."
+  },
+  "hedging": {
+    "prepared_density": 12.8,
+    "qa_density": 19.0,
+    "prepared_count": 3,
+    "qa_count": 4,
+    "prepared_words": 235,
+    "qa_words": 211,
+    "top_terms": [
+      { "term": "about", "count": 3 },
+      { "term": "we believe", "count": 1 },
+      { "term": "should", "count": 1 },
+      { "term": "we expect", "count": 1 },
+      { "term": "may", "count": 1 }
+    ],
+    "note": "Computed in-browser by the deterministic counter over the committed transcript excerpt (public/samples/transcripts/tsla.txt). The highest Q&A hedge density in the set — qualifiers cluster on Optimus and Robotaxi timing."
+  },
+  "guidance": {
+    "direction": "reaffirmed",
+    "metric": "2026 outlook (growth + capex)",
+    "prior": "Return to growth expected; FY2025 capex ~$11B",
+    "updated": "Growth reiterated; FY2026 capex >$25 billion",
+    "magnitude": "Capex more than 2x; Q1 deliveries +6.3% YoY but below expectations",
+    "evidence": [
+      {
+        "quote": "Our current expectation for 2026 is over $25 billion of CapEx. We're further increasing our investment in AI-related initiatives, including the AI infrastructure to support Robotaxi and the launch of Optimus.",
+        "speaker": "Vaibhav Taneja, CFO",
+        "section": "prepared",
+        "context": "The most concrete forward number on the call — a capex commitment, not a revenue guide, which is itself telling."
+      }
+    ]
+  },
+  "capex": {
+    "tone": "expansionary",
+    "summary": "A deliberate, large step-up: a ~$3B research semiconductor fab at Giga Texas, plus AI infrastructure for Robotaxi and Optimus and solar manufacturing equipment — funded into a quarter of negative free cash flow.",
+    "evidence": [
+      {
+        "quote": "Tesla will be building the research fab on our Giga Texas campus. This is something we expect to be probably a $3 billion-ish initiative and capable of maybe a few thousand wafers per month. SpaceX is going to take care of like the initial phase of the scaled up Terafab.",
+        "speaker": "Elon Musk, CEO",
+        "section": "qa",
+        "context": "Sizes the fab and splits responsibility with SpaceX — concrete on the near-term phase, vaguer on the scaled build."
+      }
+    ]
+  },
+  "qa_defensiveness": {
+    "score": 0.34,
+    "non_answer_ratio": 0.21,
+    "analyst_questions": 14,
+    "non_answers": 3,
+    "deflections": [
+      {
+        "question": "On the semiconductor fab, which party takes responsibility for funding, designing, building and operating it? (Will Stein, Truist)",
+        "answer": "Tesla will be building the research fab on our Giga Texas campus... SpaceX is going to take care of like the initial phase of the scaled up Terafab.",
+        "assessment": "Direct on the research fab and cost; the scaled 'Terafab' ownership stays loosely defined.",
+        "is_non_answer": false
+      },
+      {
+        "question": "Are most North American Hardware 4 drivers already using FSD? (Pierre Ferragu, New Street)",
+        "answer": "Yes. I think you're thinking about it the right way, Pierre. We are actually seeing churn of subscribers also coming down, which again is a reflection of the product is getting better.",
+        "assessment": "Confirms the premise and adds a real datapoint (declining churn) — a clean, direct answer.",
+        "is_non_answer": false
+      },
+      {
+        "question": "What will Optimus production reach this year? (paraphrased; recurring theme)",
+        "answer": "I don't know what the production rate of Optimus will be this year. It is impossible to predict these things. The limiting factor for expansion is really rigorous validation.",
+        "assessment": "Explicit refusal to commit to a number on the product the bull case leans on hardest — the call's clearest non-answer.",
+        "is_non_answer": true
+      }
+    ]
+  },
+  "cautious_phrases": [
+    {
+      "phrase": "I don't know what the production rate of Optimus will be this year. It is impossible to predict these things.",
+      "speaker": "Elon Musk, CEO",
+      "section": "qa",
+      "context": "Caveats the single product management calls its biggest ever — the gap between vision and near-term visibility."
+    },
+    {
+      "phrase": "the limiting factor for expansion is really rigorous validation, making sure things are completely safe",
+      "speaker": "Elon Musk, CEO",
+      "section": "qa",
+      "context": "Frames the Robotaxi/autonomy timeline as gated by validation rather than demand."
+    },
+    {
+      "phrase": "this may seem a lot and will have the impact of negative free cash flow for the rest of the year",
+      "speaker": "Vaibhav Taneja, CFO",
+      "section": "prepared",
+      "context": "Names the financial cost of the strategy plainly in the prepared remarks."
+    }
+  ],
+  "qoq_deltas": [
+    { "metric": "Revenue ($B, YoY)", "prior": 19.3, "current": 22.4, "delta": 3.1, "direction": "up", "higher_is_better": true },
+    { "metric": "Deliveries (k, YoY)", "prior": 336.8, "current": 358.0, "delta": 21.2, "direction": "up", "higher_is_better": true },
+    { "metric": "Auto GM ex-credits (%)", "prior": 17.9, "current": 19.2, "delta": 1.3, "direction": "up", "higher_is_better": true },
+    { "metric": "Energy storage (GWh)", "prior": 14.2, "current": 8.8, "delta": -5.4, "direction": "down", "higher_is_better": true }
+  ],
+  "narrative_shift": "The emphasis shifted from selling cars today to funding an AI-and-robotics future — capex more than doubled and the prepared remarks led with Optimus and Robotaxi while near-term deliveries and energy storage softened."
+}

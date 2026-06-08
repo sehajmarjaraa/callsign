@@ -1,0 +1,26 @@
+TESLA, INC. (TSLA) — Q1 2026 EARNINGS CALL — April 22, 2026
+Verbatim excerpt of the public earnings call, used for educational analysis. Source: public earnings call transcript (Insider Monkey) and Tesla investor materials. Quotes are reproduced as spoken; this is a representative excerpt, not the full call.
+
+PREPARED REMARKS
+
+Elon Musk (CEO): I think we've got a very exciting year ahead of us with 2026. We're going to be substantially increasing our investments in the future so we should expect to see significant — a very significant increase in capital expenditures, but I think well justified for a substantially increased future revenue stream.
+
+Vaibhav Taneja (CFO): Our current expectation for 2026 is over $25 billion of CapEx. We're further increasing our investment in AI-related initiatives, including the AI infrastructure to support Robotaxi and the launch of Optimus. We've already started placing orders for the research semiconductor fab in Austin and for solar manufacturing equipment.
+
+Vaibhav Taneja (CFO): While this may seem a lot and will have the impact of negative free cash flow for the rest of the year, we believe this is the right strategy. The future is going to be great, and the whole Tesla team is rising to the occasion to make this a reality.
+
+Elon Musk (CEO): I remain convinced of that conclusion. Optimus will be our biggest product — not just Tesla's biggest product ever, but probably the biggest product ever.
+
+Operator: We will now take questions.
+
+Q&A
+
+Will Stein (Truist): On the semiconductor fab, which party is going to take responsibility for each aspect of that project, funding it, designing it, building it, operating, taking production?
+
+Elon Musk (CEO): Tesla will be building the research fab on our Giga Texas campus. This is something we expect to be probably a $3 billion-ish initiative and capable of maybe a few thousand wafers per month. SpaceX is going to take care of like the initial phase of the scaled up Terafab.
+
+Pierre Ferragu (New Street Research): You probably sold about 100,000 cars in North America in the quarter. It sounds like most drivers in North America who have Hardware 4 would already be using FSD. Is that the right way to think about it?
+
+Ashok Elluswamy (VP, AI Software): Yes. I think you're thinking about it the right way, Pierre. We are actually seeing churn of subscribers also coming down, which again is a reflection of the product is getting better.
+
+Elon Musk (CEO): On Optimus, I don't know what the production rate of Optimus will be this year. It is impossible to predict these things. The limiting factor for expansion is really rigorous validation, making sure things are completely safe.

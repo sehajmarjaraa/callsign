@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ink-950 text-bone-200 font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    background: rgba(91, 157, 255, 0.28);
+    color: #f4f5f7;
+  }
+
+  /* Tabular numerals everywhere mono is used. */
+  .font-mono {
+    font-feature-settings: "tnum" 1, "zero" 1;
+  }
+
+  /* Thin custom scrollbar for terminal feel. */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0d12;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1f2630;
+    border-radius: 8px;
+    border: 2px solid #0b0d12;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #272f3c;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-shell px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply font-mono text-2xs uppercase tracking-[0.22em] text-bone-400;
+  }
+
+  /* Panel surface — the terminal card. */
+  .panel {
+    @apply rounded-xl border border-line bg-ink-900/70 backdrop-blur-sm;
+  }
+
+  .panel-inset {
+    @apply rounded-lg border border-line/70 bg-ink-850;
+  }
+
+  .hairline {
+    @apply border-line;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3
+      font-medium text-ink-950 transition-all duration-200
+      hover:bg-accent-glow hover:shadow-[0_0_28px_-6px_rgba(91,157,255,0.55)]
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line
+      bg-ink-850 px-5 py-3 font-medium text-bone-200 transition-colors duration-200
+      hover:border-bone-500 hover:text-bone-100
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-md border border-line bg-ink-850
+      px-2.5 py-1 font-mono text-2xs uppercase tracking-wider text-bone-300;
+  }
+}
+
+@layer utilities {
+  /* Faint engraved dot grid for the page backdrop. */
+  .bg-grid {
+    background-image: radial-gradient(
+      rgba(91, 157, 255, 0.06) 1px,
+      transparent 1px
+    );
+    background-size: 38px 38px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .reveal {
+    opacity: 0;
+  }
+  .reveal.in-view {
+    animation: fade-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.in-view {
+      opacity: 1 !important;
+      animation: none !important;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

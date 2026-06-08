@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "sector": "Semiconductors",
+    "quarter": "Q1 FY2027",
+    "archetype": "Constructive",
+    "one_liner": "Revenue guide stepped up to $91B as demand 'gone parabolic'; one real hedge is China.",
+    "generated_by": "callsignal v0.3 · public transcript (May 20, 2026) · rubric @ temp 0"
+  },
+  "signal": {
+    "label": "constructive",
+    "composite_score": 86,
+    "confidence": 0.9,
+    "drivers": [
+      {
+        "title": "Next-quarter revenue guided to $91B",
+        "detail": "Q2 FY27 guidance of $91B ±2% is up sharply from the $82B just reported (+11% sequentially), itself up 85% year over year — an acceleration, not a plateau.",
+        "contribution": 15
+      },
+      {
+        "title": "Demand framed as 'parabolic' on agentic AI",
+        "detail": "Management attributes the step-change to a specific, nameable driver (agentic AI) rather than generic optimism, and backs it with a $145B total-supply commitment.",
+        "contribution": 9
+      },
+      {
+        "title": "China remains an uncapped risk",
+        "detail": "The outlook explicitly assumes no meaningful China data-center revenue; management says it is 'uncertain whether any imports will be allowed.'",
+        "contribution": -5
+      }
+    ]
+  },
+  "sentiment": {
+    "score": 0.71,
+    "label": "Positive",
+    "summary": "Among the most constructive reads in the set: records across revenue, operating income, and free cash flow, paired with a guide that accelerates. The single offset is a candid China caveat baked into the outlook.",
+    "evidence": [
+      {
+        "quote": "Demand has gone parabolic. The reason is simple. Agentic AI has arrived.",
+        "speaker": "Jensen Huang, President & CEO",
+        "section": "prepared",
+        "context": "Names the demand driver explicitly rather than gesturing at it — a specific, falsifiable claim."
+      },
+      {
+        "quote": "Delivered an exceptional quarter. With revenue, operating income, and free cash flow exceeding our prior records.",
+        "speaker": "Colette Kress, EVP & CFO",
+        "section": "prepared",
+        "context": "Anchors the tone on realized records across three metrics, not a single headline number."
+      },
+      {
+        "quote": "NVIDIA is the platform of this era. Of all the platforms in the world, NVIDIA Compute supports the richest diversity of demand.",
+        "speaker": "Jensen Huang, President & CEO",
+        "section": "prepared",
+        "context": "Positioning statement; aspirational but consistent with the quantified demand backdrop."
+      }
+    ]
+  },
+  "tone": {
+    "constructive": 0.7,
+    "neutral": 0.22,
+    "cautious": 0.08,
+    "note": "Cautious share is concentrated almost entirely in the China and supply commentary; the rest of the call is constructive or factual."
+  },
+  "hedging": {
+    "prepared_density": 8.8,
+    "qa_density": 11.8,
+    "prepared_count": 2,
+    "qa_count": 2,
+    "prepared_words": 228,
+    "qa_words": 169,
+    "top_terms": [
+      { "term": "uncertain", "count": 1 },
+      { "term": "hard to say", "count": 1 },
+      { "term": "may", "count": 1 },
+      { "term": "about", "count": 1 }
+    ],
+    "note": "Computed in-browser by the deterministic counter over the committed transcript excerpt (public/samples/transcripts/nvda.txt). Excerpt-level figures; the Q&A hedges cluster on China and ramp-timing."
+  },
+  "guidance": {
+    "direction": "raised",
+    "metric": "Q2 FY2027 revenue",
+    "prior": "$82.0B reported (Q1 FY27)",
+    "updated": "$91.0B ± 2%",
+    "magnitude": "+11% sequential; well above the prior cadence",
+    "evidence": [
+      {
+        "quote": "For the second quarter of fiscal 2027, total revenue is expected to be $91 billion, plus or minus 2%.",
+        "speaker": "Colette Kress, EVP & CFO",
+        "section": "prepared",
+        "context": "Explicit guide; steps up from $82B just reported and assumes no meaningful China contribution."
+      }
+    ]
+  },
+  "capex": {
+    "tone": "expansionary",
+    "summary": "Supply, not demand, is the constraint. Management raised total supply commitments to $145B to chase the demand curve, while acknowledging it is 'not immune to supply challenges.'",
+    "evidence": [
+      {
+        "quote": "In Q1, we increased total supply inclusive of inventory purchase commitments on prepaids to $145 billion.",
+        "speaker": "Colette Kress, EVP & CFO",
+        "section": "prepared",
+        "context": "A concrete, sized commitment to expanding supply — the bottleneck in a demand-led story."
+      }
+    ]
+  },
+  "qa_defensiveness": {
+    "score": 0.16,
+    "non_answer_ratio": 0.08,
+    "analyst_questions": 12,
+    "non_answers": 1,
+    "deflections": [
+      {
+        "question": "What drove the change in segmentation, and are there competitive differences between the two segments? (Joseph Moore, Morgan Stanley)",
+        "answer": "We wanted to understand our business better. AI is very diverse. The simplest way of understanding our business. Each one of them have different stacks in a lot of ways. They have different operating systems.",
+        "assessment": "Direct rationale for the reporting change; answers the 'why' even if the competitive nuance stays high-level.",
+        "is_non_answer": false
+      },
+      {
+        "question": "Is the $20 billion for standalone Vera CPUs, and is it incremental or cannibalizing GPU workloads? (Vivek Arya, Bank of America)",
+        "answer": "The 20 billion is for standalone CPU. The harness runs on CPU. And the tool use runs on CPUs.",
+        "assessment": "Confirms the figure and the use case specifically; concise but responsive.",
+        "is_non_answer": false
+      }
+    ]
+  },
+  "cautious_phrases": [
+    {
+      "phrase": "We are uncertain whether any imports will be allowed",
+      "speaker": "Colette Kress, EVP & CFO",
+      "section": "prepared",
+      "context": "The single most consequential caveat — the China assumption sits underneath the entire guide."
+    },
+    {
+      "phrase": "We are not immune to supply challenges",
+      "speaker": "Colette Kress, EVP & CFO",
+      "section": "prepared",
+      "context": "Acknowledges the binding constraint in a demand-led quarter is supply."
+    },
+    {
+      "phrase": "it is hard to say at this point, what will be a faster ramp",
+      "speaker": "Colette Kress, EVP & CFO",
+      "section": "qa",
+      "context": "Hedges product-ramp timing while leaving the demand thesis intact."
+    }
+  ],
+  "qoq_deltas": [
+    { "metric": "Revenue ($B)", "prior": 68.1, "current": 82.0, "delta": 13.9, "direction": "up", "higher_is_better": true },
+    { "metric": "Data center ($B)", "prior": 62.3, "current": 75.0, "delta": 12.7, "direction": "up", "higher_is_better": true },
+    { "metric": "Gross margin (%)", "prior": 75.0, "current": 74.9, "delta": -0.1, "direction": "down", "higher_is_better": true },
+    { "metric": "Next-Q guide ($B)", "prior": 82.0, "current": 91.0, "delta": 9.0, "direction": "up", "higher_is_better": true }
+  ],
+  "narrative_shift": "The framing moved from 'Blackwell is ramping' last quarter to 'demand has gone parabolic as agentic AI arrives' — from supply-side execution to a demand story the company now says it cannot fully supply."
+}
