@@ -3,7 +3,7 @@ import { SITE } from "../lib/site";
 import { scoreHex, statusOf } from "../lib/status";
 import { pct } from "../lib/format";
 import { ScoreDial, StatusBadge } from "./ui";
-import { LinkedInIcon, GitHubIcon, DocIcon, ArrowDownIcon } from "./icons";
+import { LinkedInIcon, GitHubIcon, DocIcon, MailIcon, ArrowDownIcon } from "./icons";
 
 function HeroReadout() {
   const a = SAMPLES.nvda;
@@ -148,6 +148,9 @@ export function Hero() {
                 </BuilderLink>
                 <BuilderLink href={SITE.links.resume} label="Résumé">
                   <DocIcon className="h-4 w-4" />
+                </BuilderLink>
+                <BuilderLink href={`mailto:${SITE.email}`} label="Email">
+                  <MailIcon className="h-4 w-4" />
                 </BuilderLink>
               </div>
             </div>

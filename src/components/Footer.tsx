@@ -1,5 +1,5 @@
 import { SITE } from "../lib/site";
-import { LinkedInIcon, GitHubIcon, DocIcon } from "./icons";
+import { LinkedInIcon, GitHubIcon, DocIcon, MailIcon } from "./icons";
 
 export function Footer() {
   return (
@@ -23,6 +23,9 @@ export function Footer() {
               </FootLink>
               <FootLink href={SITE.links.resume} label="Résumé">
                 <DocIcon className="h-4 w-4" />
+              </FootLink>
+              <FootLink href={`mailto:${SITE.email}`} label="Email">
+                <MailIcon className="h-4 w-4" />
               </FootLink>
             </div>
           </div>

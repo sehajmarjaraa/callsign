@@ -3,6 +3,7 @@ export const SITE = {
   project: "callsignal",
   tagline: "Auditable buy-side signals from earnings calls.",
   builder: "Sehaj Marjara",
+  email: "marjaras@msu.edu",
   links: {
     linkedin: "https://www.linkedin.com/in/sehajmarjara/",
     github: "https://github.com/sehajmarjaraa",
