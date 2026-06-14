@@ -27,13 +27,15 @@ function HeroReadout() {
           </span>
         </div>
 
-        <div className="mt-5 flex items-center gap-6">
-          <ScoreDial score={a.signal.composite_score} hex={hex} size={150} />
+        <div className="mt-5 flex items-center gap-5">
+          <div className="shrink-0">
+            <ScoreDial score={a.signal.composite_score} hex={hex} size={132} />
+          </div>
           <div className="min-w-0 flex-1">
             <StatusBadge label={a.signal.label} />
             <div className="mt-3 space-y-2">
               {a.signal.drivers.slice(0, 3).map((d, i) => (
-                <div key={i} className="flex items-center gap-2">
+                <div key={i} className="flex min-w-0 items-center gap-2">
                   <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-good/70" />
                   <span className="truncate text-xs text-bone-300">
                     {d.title}
@@ -79,11 +81,11 @@ function MiniStat({
   const color =
     tone === "good" ? "text-good" : tone === "warn" ? "text-warn" : "text-bad";
   return (
-    <div className="panel-inset px-3 py-2">
-      <div className="font-mono text-2xs uppercase tracking-wider text-bone-500">
+    <div className="panel-inset min-w-0 px-3 py-2">
+      <div className="truncate font-mono text-2xs uppercase tracking-wider text-bone-500">
         {label}
       </div>
-      <div className={`mt-0.5 font-mono text-sm font-semibold capitalize tabular-nums ${color}`}>
+      <div className={`mt-0.5 truncate font-mono text-sm font-semibold capitalize tabular-nums ${color}`}>
         {value}
       </div>
     </div>
@@ -102,7 +104,7 @@ export function Hero() {
         style={{ background: "radial-gradient(circle, #5b9dff, transparent 70%)" }}
       />
 
-      <div className="shell relative grid items-center gap-12 pb-16 pt-24 sm:pt-28 lg:grid-cols-[1.05fr,0.95fr] lg:pb-24 lg:pt-32">
+      <div className="shell relative grid grid-cols-1 items-center gap-12 pb-16 pt-24 sm:pt-28 lg:grid-cols-[1.05fr,0.95fr] lg:pb-24 lg:pt-32">
         <div className="animate-fade-rise">
           <div className="mb-6 flex flex-wrap items-center gap-2">
             <span className="chip border-accent/30 text-accent">

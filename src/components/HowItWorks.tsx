@@ -44,7 +44,7 @@ export function HowItWorks() {
           </p>
         </Reveal>
 
-        <div className="mt-10 grid gap-4 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-3">
           {PANELS.map((p, i) => (
             <Reveal key={p.n} delay={i * 90}>
               <div className="panel group h-full p-6 transition-colors duration-300 hover:border-bone-600">

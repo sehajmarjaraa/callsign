@@ -111,7 +111,7 @@ export function LiveMode() {
               </p>
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-[1fr,1.4fr]">
+            <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr,1.4fr]">
               <div className="space-y-4">
                 <div>
                   <label className="mb-1.5 block font-mono text-2xs uppercase tracking-wider text-bone-400">

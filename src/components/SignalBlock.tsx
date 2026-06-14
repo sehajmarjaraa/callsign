@@ -24,7 +24,7 @@ export function SignalBlock({
         className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-20 blur-3xl"
         style={{ background: hex }}
       />
-      <div className="relative grid gap-7 sm:grid-cols-[auto,1fr] sm:items-center">
+      <div className="relative grid grid-cols-1 gap-7 sm:grid-cols-[auto,1fr] sm:items-center">
         <div className="flex flex-col items-center gap-4 sm:items-start">
           <ScoreDial score={signal.composite_score} hex={hex} deps={[depKey]} />
           <div className="flex items-center gap-3">
